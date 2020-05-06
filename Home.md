@@ -1,1 +1,1 @@
-Welcome to the Love-Universe wiki!
+**Love Universe** is an object environment engine for the LÖVE framework written in Lua. At its root, this is what Love Universe is, but it can also become its own physics engine with extensions. 
