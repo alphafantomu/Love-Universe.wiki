@@ -10,9 +10,21 @@ Below are how you can make your own classes and types, having similar implementa
 ## Class API
 The list contains all the classes that exist and that you're able to interact with and modify.
 
-* Empty
+* World
+* Space
+* Time
+* Players
+* Storage
+* Database
+* Audio
+* Window
+* Http
+* Block
 
 ## Typing API
 The list contains all the special data types that exist that you can create and modify.
 
-* Empty
+* Vector
+* Color
+* Ripple
+* Connection
