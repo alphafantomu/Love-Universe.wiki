@@ -73,7 +73,7 @@ Custom Types are managed by `Type.lua`, you're going to have to require the modu
 ```lua
 require('Framework/Type'); --manages custom typing
 ```
-An example _PropertyData_ can be found below, note `Generator = true` is recommended, and `IsCallback = false` is suggested. Alternatively you can have the default value be the actual vector object itself too. Most definitely `EditMode = 3` is also suggested.
+An example _PropertyData_ can be found below, note `Generator = true` is recommended, and `IsCallback = false` is suggested. Alternatively you can have the default value be the actual vector object itself too. `EditMode = 3` is also suggested.
 
 ```lua
 {
