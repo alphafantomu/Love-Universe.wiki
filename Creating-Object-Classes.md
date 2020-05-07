@@ -73,7 +73,7 @@ Custom Types are managed by `Type.lua`, you're going to have to require the modu
 ```lua
 require('Framework/Type'); --manages custom typing
 ```
-An example _PropertyData_ can be found below, note `Generator = true` is recommended, and `IsCallback = false` is suggested. Alternatively you can have the default value be the actual vector object itself too. `EditMode = 3` is also suggested.
+An example _PropertyData_ can be found below, note `Generator = true` is recommended, and `IsCallback = false` is suggested. Alternatively you can have the default value be the actual vector object itself too. `EditMode = 3` is also suggested. Except for the fact that the Data classes have to be created before you do this.
 
 ```lua
 {
@@ -87,6 +87,21 @@ An example _PropertyData_ can be found below, note `Generator = true` is recomme
         vector.y = 0;
         return vector;
     end;
+};
+```
+Alternative execution can be found below, but note that the Vector has to be created before the property is registered.
+```lua
+{
+    Name = 'Position';
+    Generator = false;
+    IsCallback = false;
+    EditMode = 3;
+    Default = (function(self)
+        local vector = CustomTypes:createType('Vector');
+        vector.x = 0;
+        vector.y = 0;
+        return vector;
+    end)();
 };
 ```
 
