@@ -22,7 +22,7 @@ Object:newClass('Particle', {
 }, <Limited>);
 ```
 ### Adding properties
-<PropertiesList> contains a list of Property tables with their information etc.
+_PropertiesList_ contains a list of Property tables with their information etc.
 ```lua
 {
     <PropertyData>
@@ -31,7 +31,7 @@ Object:newClass('Particle', {
     ...
 };
 ```
-<PropertyData> are arranged like this
+_PropertyData_ are arranged like this
 ```lua
 {
     Name = '<Name>';
@@ -49,7 +49,7 @@ Object:newClass('Particle', {
     * 1 - Only read permissions
     * 2 - Only write permissions
     * 3 - Read and write permissions
-* _Value_ is any value, be it a function, another Object Class, an event or even just standard integers, strings and booleans. 
+* _Value_ is any value, be it a function, another Object Class, an event, or even just standard integers, strings and booleans. 
 
 ### Limiting
 <Limited> is a boolean value that determines whether or not the object can only be created once per world. If you want to limit the object, <Limited> has to be true, if you want no limit then <Limited> has to be false.
