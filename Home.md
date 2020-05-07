@@ -28,3 +28,4 @@ The list contains all the special data types that exist that you can create and 
 * Color
 * Ripple
 * Connection
+* Timer
