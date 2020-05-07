@@ -1,7 +1,7 @@
-**Love Universe** is an object environment engine (OEE) for the LÖVE framework written in Lua. At its root, this is what Love Universe is, but it can also become its own physics engine with extensions. You can find information here on how to write your own objects and types into the system, maybe even replicate Roblox's system, understanding and finding properties on provided objects, etc. You can find general information on Love Universe's [README](https://github.com/alphafantomu/Love-Universe/blob/master/README.md) and information on Love2D [here](https://love2d.org/).
+**Love Universe** is an object environment engine (OEE) for the LÖVE framework written in Lua. It can also become its own physics engine with the right modules. You can find information here on how to write your own objects and types into the ancestry, understanding and finding properties on provided objects, etc. You can find general information on Love Universe's [README](https://github.com/alphafantomu/Love-Universe/blob/master/README.md) and information on Love2D [here](https://love2d.org/).
 
 ## OEE Tutorials
-Below are how you can make your own classes and types, having similar implementation and interactions to Roblox's own classes and types.
+Below are how you can make your own classes and types, Object Classes being instances such as `World` and `Block`, Data Classes being data types such as `Vector` and `Color`, and Ripples are data classes themselves, they help manage events.
 
 * [Object Classes](https://github.com/alphafantomu/Love-Universe/wiki/Creating-Object-Classes)
 * [Data Classes](https://github.com/alphafantomu/Love-Universe/wiki/Creating-Data-Classes)
