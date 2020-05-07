@@ -75,6 +75,8 @@ require('Framework/Type'); --manages custom typing
 ```
 An example _PropertyData_ can be found below, note `Generator = true` is recommended, and `IsCallback = false` is suggested. Alternatively you can have the default value be the actual vector object itself too. `EditMode = 3` is also suggested. Except for the fact that the Data classes have to be created before you do this.
 
+**Note: Generator will run the default value function ONCE, afterward whatever the function returns is then saved internally to be referenced again.**
+
 ```lua
 {
     Name = 'Position';
