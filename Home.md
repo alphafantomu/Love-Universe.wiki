@@ -3,7 +3,7 @@
 ## OEE Tutorials
 Below are how you can make your own classes and types, having similar implementation and interactions to Roblox's own classes and types.
 
-* Classes
+* [Object Classes](https://github.com/alphafantomu/Love-Universe/wiki/Creating-Object-Classes)
 * Data Types
 * Events
 
