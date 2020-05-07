@@ -1,4 +1,4 @@
-Before you start creating classes, you need to know the terminology that will be referred to here. **Object Classes** refer to the objects that you can manipulate, blocks, the world etc. **Data Classes** refer to data types, these aren't part of the ancestry but part of the objects inside the ancestry. This document tells you how to create **Object Classes**. If you would like to create **Data Classes**, you may find it here.
+Before you start creating classes, you need to know the terminology that will be referred to here. **Object Classes** refer to the objects that you can manipulate, blocks, the world etc. **Data Classes** refer to data types, these aren't part of the ancestry but part of the objects inside the ancestry. This document tells you how to create **Object Classes**. If you would like to create **Data Classes**, you may find it [here](https://github.com/alphafantomu/Love-Universe/wiki/Creating-Data-Classes).
 
 ***
 
