@@ -49,7 +49,26 @@ _PropertyData_ are arranged like this
     * 1 - Only read permissions
     * 2 - Only write permissions
     * 3 - Read and write permissions
-* _Value_ is any value, be it a function, another Object Class, an event, or even just standard integers, strings and booleans. 
+* _Value_ is any value, be it a function, another Object Class, an event, or even just standard integers, strings, and booleans. 
+
+### Registering Ripple Properties
+_Ripples_ are managed by `Ripple.lua`, in order to create a ripple property, `EditMode = 1` and `Generator = true` in the _PropertyData_ have to be set. EditMode isn't required but recommended, but Generator is required for it to work properly.
+
+```lua
+require('Framework/Ripple'); --manages the events
+```
+We need to load up Ripple in order for functionality to work correctly.
+```lua
+{
+    Name = 'RippleName';
+    Generator = true;
+    IsCallback = false;
+    EditMode = 1;
+    Default = function(self)
+        return Ripple:TearRipple('RippleName'); --RippleName is whatever the event name is
+    end;
+};
+```
 
 ### Limiting
 <Limited> is a boolean value that determines whether or not the object can only be created once per world. If you want to limit the object, <Limited> has to be true, if you want no limit then <Limited> has to be false.
