@@ -16,7 +16,6 @@ You don't need to set a variable for the module as the module does that for you,
 ### Creating a class
 The main function you want to use to create a class is `Object.newClass`, arguments this function is shown here. <...> are placeholders.
 ```lua
-require('Framework/Object');
 Object:newClass('Particle', {
     <PropertiesList>
 }, <Limited>);
@@ -66,6 +65,27 @@ We need to load up Ripple in order for functionality to work correctly.
     EditMode = 1;
     Default = function(self)
         return Ripple:TearRipple('RippleName'); --RippleName is whatever the event name is
+    end;
+};
+```
+### Registering Custom Types
+Custom Types are managed by `Type.lua`, you're going to have to require the module first before you want to create one, when the module is required the API can be referenced via `CustomTypes`.
+```lua
+require('Framework/Type'); --manages custom typing
+```
+An example _PropertyData_ can be found below, note `Generator = true` is recommended, and `IsCallback = false` is suggested. Alternatively you can have the default value be the actual vector object itself too. Most definitely `EditMode = 3` is also suggested.
+
+```lua
+{
+    Name = 'Position';
+    Generator = true;
+    IsCallback = false;
+    EditMode = 3;
+    Default = function(self)
+        local vector = CustomTypes:createType('Vector');
+        vector.x = 0;
+        vector.y = 0;
+        return vector;
     end;
 };
 ```
