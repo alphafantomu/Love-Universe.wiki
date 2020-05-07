@@ -4,8 +4,8 @@
 Below are how you can make your own classes and types, having similar implementation and interactions to Roblox's own classes and types.
 
 * [Object Classes](https://github.com/alphafantomu/Love-Universe/wiki/Creating-Object-Classes)
-* Data Types
-* Events
+* [Data Classes](https://github.com/alphafantomu/Love-Universe/wiki/Creating-Data-Classes)
+* [Ripples](https://github.com/alphafantomu/Love-Universe/wiki/Creating-Ripples)
 
 ## Class API
 The list contains all the classes that exist and that you're able to interact with and modify.
