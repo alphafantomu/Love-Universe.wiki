@@ -1,1 +1,63 @@
 Before you start creating classes, you need to know the terminology that will be referred to here. **Object Classes** refer to the objects that you can manipulate, blocks, the world etc. **Data Classes** refer to data types, these aren't part of the ancestry but part of the objects inside the ancestry. This document tells you how to create **Object Classes**. If you would like to create **Data Classes**, you may find it here.
+
+***
+
+## Who manages the Object Classes?
+Object Classes are managed by ``Object.lua``, located at ``/Framework/Object.lua``. Object manages how the ancestry works, parenting, but also is the handler for all the Object Classes you may create.
+
+## Creating a class
+### Requiring the necessary libraries
+Within your code, preferably at the beginning, you want to require the Object module for proper functionality.
+```lua
+require('Framework/Object');
+```
+You don't need to set a variable for the module as the module does that for you, in this case it's `Object`.
+
+### Creating a class
+The main function you want to use to create a class is `Object.newClass`, arguments this function is shown here. <...> are placeholders.
+```lua
+require('Framework/Object');
+Object:newClass('Particle', {
+    <PropertiesList>
+}, <Limited>);
+```
+### Adding properties
+<PropertiesList> contains a list of Property tables with their information etc.
+```lua
+{
+    <PropertyData>
+    <PropertyData>
+    <PropertyData>
+    ...
+};
+```
+<PropertyData> are arranged like this
+```lua
+{
+    Name = '<Name>';
+    Generator = <Generator>;
+    IsCallback = <IsCallback>;
+    EditMode = <EditMode>;
+    Default = <Value>;
+};
+```
+* _Name_ is strictly a string, refers to the name of the property, such as `Name` or `CanCollide`.
+* _Generator_ is strictly a boolean, this determines whether or not when the default value will be called every time the property is referenced.
+* _IsCallback_ is strictly a boolean, determines whether or not the default value is considered a callback only if the default value is a function. If true, the property can be overridden by another function to set the callback function.
+* _EditMode_ is strictly an integer value, Edit Mode determines the interaction for the property.
+    * 0 - No read or write permissions
+    * 1 - Only read permissions
+    * 2 - Only write permissions
+    * 3 - Read and write permissions
+* _Value_ is any value, be it a function, another Object Class, an event or even just standard integers, strings and booleans. 
+
+### Limiting
+<Limited> is a boolean value that determines whether or not the object can only be created once per world. If you want to limit the object, <Limited> has to be true, if you want no limit then <Limited> has to be false.
+
+```lua
+--If you want one Object Class per world.
+require('Framework/Object');
+Object:newClass('Particle', {
+    <PropertiesList>
+}, true);
+```
