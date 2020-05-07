@@ -41,7 +41,7 @@ _PropertyData_ are arranged like this
 };
 ```
 * _Name_ is strictly a string, refers to the name of the property, such as `Name` or `CanCollide`.
-* _Generator_ is strictly a boolean, this determines whether or not when the default value will be called every time the property is referenced.
+* _Generator_ is strictly a boolean, this determines whether or not when the default value will be called, if true default value will be called **ONCE** and whatever is returned will be saved into the object.
 * _IsCallback_ is strictly a boolean, determines whether or not the default value is considered a callback only if the default value is a function. If true, the property can be overridden by another function to set the callback function.
 * _EditMode_ is strictly an integer value, Edit Mode determines the interaction for the property.
     * 0 - No read or write permissions
