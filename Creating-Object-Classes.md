@@ -74,7 +74,25 @@ We need to load up Ripple in order for functionality to work correctly.
 };
 ```
 Note that there are actually two kinds of ripples, the standard one shown above, and proxy ripples.
-For more information on ripples, you can go 
+For more information on ripples, you can go [here](https://github.com/alphafantomu/Love-Universe/wiki/Creating-Ripples).
+
+If you wish to have a property be a proxy ripple, then simply return the `Ripple.AttachProcessor` function instead and after `Ripple.TearRipple`.
+
+```lua
+{
+    Name = 'RippleName';
+    Generator = true;
+    IsCallback = false;
+    EditMode = 1;
+    Default = function(self)
+        local RippleObject = Ripple:TearRipple('RippleName'); --RippleName is whatever the event name is
+        return Ripple:AttachProcessor(self, 'RippleName');
+    end;
+};
+```
+
+Proxy Ripples are created so that it's easier to call events that are specified to a specific Object or Data Class, standard ripples are more generalized events, firing an entire standard ripple will send the same arguments to all the connections different or not. However, firing a proxy ripple will only fire a set number of connections for a specific class.
+
 ***
 
 ### Registering Custom Types
