@@ -73,7 +73,8 @@ We need to load up Ripple in order for functionality to work correctly.
     end;
 };
 ```
-
+Note that there are actually two kinds of ripples, the standard one shown above, and proxy ripples.
+For more information on ripples, you can go 
 ***
 
 ### Registering Custom Types
