@@ -20,6 +20,9 @@ Object:newClass('Particle', {
     <PropertiesList>
 }, <Limited>);
 ```
+
+***
+
 ### Adding properties
 _PropertiesList_ contains a list of Property tables with their information etc.
 ```lua
@@ -50,6 +53,8 @@ _PropertyData_ are arranged like this
     * 3 - Read and write permissions
 * _Value_ is any value, be it a function, another Object Class, an event, or even just standard integers, strings, and booleans. 
 
+***
+
 ### Registering Ripple Properties
 _Ripples_ are managed by `Ripple.lua`, in order to create a ripple property, `EditMode = 1` and `Generator = true` in the _PropertyData_ have to be set. EditMode isn't required but recommended, but Generator is required for it to work properly.
 
@@ -68,6 +73,9 @@ We need to load up Ripple in order for functionality to work correctly.
     end;
 };
 ```
+
+***
+
 ### Registering Custom Types
 Custom Types are managed by `Type.lua`, you're going to have to require the module first before you want to create one, when the module is required the API can be referenced via `CustomTypes`.
 ```lua
@@ -107,8 +115,10 @@ Alternative execution can be found below, but note that the Vector has to be cre
 };
 ```
 
+***
+
 ### Limiting
-<Limited> is a boolean value that determines whether or not the object can only be created once per world. If you want to limit the object, <Limited> has to be true, if you want no limit then <Limited> has to be false.
+_Limited_ is a boolean value that determines whether or not the object can only be created once per world. If you want to limit the object, <Limited> has to be true, if you want no limit then <Limited> has to be false.
 
 ```lua
 --If you want one Object Class per world.
