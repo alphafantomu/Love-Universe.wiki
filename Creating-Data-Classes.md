@@ -54,5 +54,50 @@ _PropertyData_ is arranged similarly to the _PropertyData_ used for **Object Cla
 
 ***
 
-### Registering Ripple Properties and Custom Types
-As of 5/8/2020, creating Ripples and Data Classes as properties for Data Classes haven't been tested yet, but in theory, it works in the same way as if you were registering Ripples and Data Classes for an Object Class.
+### Registering Ripple Properties
+_Ripples_ are managed by `Ripple.lua`, in order to create a ripple property, `edit_mode = 1` and `function_dependent = true` options are recommended for the property to work as expected. We need to load up the module for correct functionality.
+```lua
+require('Framework/Ripple');
+```
+A standard ripple can be registered like the example below
+```lua
+{
+    index = 'Changed';
+    function_dependent = true;
+    is_callback = false;
+    default = function(self)
+        local RippleObject = Ripple:TearRipple('Changed'); --Changed is whatever the ripple name is
+	return RippleObject;
+    end;
+    edit_mode = 1;
+};
+```
+A proxy ripple is similar, just another function shown in the example below
+```lua
+{
+    index = 'Changed';
+    function_dependent = true;
+    is_callback = false;
+    default = function(self)
+        local RippleObject = Ripple:TearRipple('Changed'); --Changed is whatever the ripple name is
+	return Ripple:AttachProcessor(self, 'Changed');
+    end;
+    edit_mode = 1;
+};
+```
+
+***
+
+### Registering Custom Types
+To register a custom type, `edit_mode = 3` and `function_dependent = true` is recommended, relatively similar to registering a Data Class to a property for a Object Class.
+```lua
+{
+    index = 'Changed';
+    function_dependent = true;
+    is_callback = false;
+    default = function(self)
+	return CustomTypes:createType('Vector');
+    end;
+    edit_mode = 3;
+};
+```
