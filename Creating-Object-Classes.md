@@ -7,7 +7,7 @@ Object Classes are managed by ``Object.lua``, located at ``/Framework/Object.lua
 
 ## Creating a class
 ### Requiring the necessary libraries
-Within your code, preferably at the beginning, you want to require the Object module for proper functionality.
+Within your code, preferably at the beginning, you want to require the ``Object`` module for proper functionality.
 ```lua
 require('Framework/Object');
 ```
