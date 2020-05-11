@@ -40,3 +40,31 @@ Triggers when the mouse is being moved
 | y | Number | y position of the mouse |
 
 Triggers when the mouse is being idle
+
+### WheelMoved(x, y)
+| Argument | Type | Description |
+|---|---|---|
+| x | Number | Direction of the scroll wheel on the x-axis |
+| y | Number | Direction of the scroll wheel on the y-axis |
+
+Triggers when the scroll wheel is being moved up, down, left, or right.
+
+### ButtonDown(x, y, button, presses)
+| Argument | Type | Description |
+|---|---|---|
+| x | Number | x position of the mouse |
+| y | Number | y position of the mouse |
+| button | Number | Corresponding mouse button number that was pressed |
+| presses | Number | How many times the same button has been pressed consecutively |
+
+Triggers when a mouse button is being pressed
+
+### ButtonUp(x, y, button, presses)
+| Argument | Type | Description |
+|---|---|---|
+| x | Number | x position of the mouse |
+| y | Number | y position of the mouse |
+| button | Number | Corresponding mouse button number that was pressed |
+| presses | Number | How many times the same button has been pressed consecutively |
+
+Triggers when a mouse button is being released
