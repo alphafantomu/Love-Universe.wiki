@@ -14,12 +14,11 @@ The list contains all the classes that exist and that you're able to interact wi
 * Space
 * Time
 * Players
-* Storage
-* Database
+
 * Audio
 * Window
-* Http
 * Block
+* Mouse
 
 ## Typing API
 The list contains all the special data types that exist that you can create and modify.
