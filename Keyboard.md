@@ -10,7 +10,7 @@ Keyboard Object Class allows for keyboard functionality, this is not a limited o
 ***
 
 ## Methods
-### Move(x, y)
+### None()
 | Parameter | Type | Optional | Description |
 |---|---|---|---|
 | None | None | None | None |
