@@ -27,3 +27,11 @@ None <br></br>
 | repeated | Boolean | Indicates whether or not this key is a repeat key event |
 
 Triggers when a key on a keyboard is being pressed
+
+### InputUp(key, scancode)
+| Argument | Type | Description |
+|---|---|---|
+| key | String | Key string of the pressed key |
+| scancode | String | Scancode string of the pressed key |
+
+Triggers when a key on a keyboard is being released
