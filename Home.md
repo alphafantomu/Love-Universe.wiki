@@ -18,6 +18,7 @@ The list contains all the classes that exist and that you're able to interact wi
 * Window
 * Block
 * [Mouse](https://github.com/alphafantomu/Love-Universe/wiki/Mouse)
+* [Keyboard](https://github.com/alphafantomu/Love-Universe/wiki/Keyboard)
 
 ## Typing API
 The list contains all the special data types that exist that you can create and modify.
