@@ -14,10 +14,10 @@ Mouse Object Class allows for mouse functionality, this is not a limited object 
 
 ## Methods
 ### Move(x, y)
-| Parameter | Type | Optional |
-|---|---|---|
-| x | Number | No |
-| y | Number | No |
+| Parameter | Type | Optional | Description |
+|---|---|---|---|
+| x | Number | No | x position that the mouse should move to |
+| y | Number | No | y position that the mouse should move to |
 
 Moves the mouse position to any x and y position within the window <br></br>
 **Returns:** None
