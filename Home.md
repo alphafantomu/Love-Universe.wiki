@@ -14,7 +14,6 @@ The list contains all the classes that exist and that you're able to interact wi
 * Space
 * Time
 * Players
-
 * Audio
 * Window
 * Block
