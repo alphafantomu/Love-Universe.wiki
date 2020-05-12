@@ -33,4 +33,13 @@ The list contains all the special data types that exist that you can create and 
 ## API
 The list contains the API for the libraries supplied by Love Universe.
 
-* None
+* [Application](https://github.com/alphafantomu/Love-Universe/wiki/Application-(Library))
+* [Enumeration](https://github.com/alphafantomu/Love-Universe/wiki/Enumeration-(Library))
+* [Input](https://github.com/alphafantomu/Love-Universe/wiki/Input-(Library))
+* [Object](https://github.com/alphafantomu/Love-Universe/wiki/Object-(Library))
+* [Physics](https://github.com/alphafantomu/Love-Universe/wiki/Physics-(Library))
+* [Ripple](https://github.com/alphafantomu/Love-Universe/wiki/Ripple-(Library))
+* [Time](https://github.com/alphafantomu/Love-Universe/wiki/Time-(Library))
+* [Drawing](https://github.com/alphafantomu/Love-Universe/wiki/Drawing-(Library))
+* [Particle](https://github.com/alphafantomu/Love-Universe/wiki/Particle-(Library))
+* [Waterfall](https://github.com/alphafantomu/Love-Universe/wiki/Waterfall-(Library))
