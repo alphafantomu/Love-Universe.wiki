@@ -10,25 +10,25 @@ Below are how you can make your own classes and types, Object Classes being inst
 ## Class API
 The list contains all the classes that exist and that you're able to interact with and modify.
 
-* World
-* Space
-* Time
-* Players
-* Audio
+* [World](https://github.com/alphafantomu/Love-Universe/wiki/World)
+* [Space](https://github.com/alphafantomu/Love-Universe/wiki/Space)
+* [Time](https://github.com/alphafantomu/Love-Universe/wiki/Time)
+* [Players](https://github.com/alphafantomu/Love-Universe/wiki/Players)
+* [Audio](https://github.com/alphafantomu/Love-Universe/wiki/Audio)
 * Window
-* Block
+* [Block](https://github.com/alphafantomu/Love-Universe/wiki/Block)
 * [Mouse](https://github.com/alphafantomu/Love-Universe/wiki/Mouse)
 * [Keyboard](https://github.com/alphafantomu/Love-Universe/wiki/Keyboard)
 
 ## Typing API
 The list contains all the special data types that exist that you can create and modify.
 
-* Vector
-* Color
-* Ripple
-* Processor
-* Connection
-* Timer
+* [Vector](https://github.com/alphafantomu/Love-Universe/wiki/Vector)
+* [Color](https://github.com/alphafantomu/Love-Universe/wiki/Color)
+* [Ripple](https://github.com/alphafantomu/Love-Universe/wiki/Ripple)
+* [Processor](https://github.com/alphafantomu/Love-Universe/wiki/Processor)
+* [Connection](https://github.com/alphafantomu/Love-Universe/wiki/Connection)
+* [Timer](https://github.com/alphafantomu/Love-Universe/wiki/Timer)
 
 ## API
 The list contains the API for the libraries supplied by Love Universe.
