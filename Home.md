@@ -26,6 +26,7 @@ The list contains all the special data types that exist that you can create and 
 * Vector
 * Color
 * Ripple
+* Processor
 * Connection
 * Timer
 
