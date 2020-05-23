@@ -38,6 +38,7 @@ _PropertyData_ are arranged like this
 {
     Name = '<Name>';
     Generator = <Generator>;
+    Updater = <Updater>;
     IsCallback = <IsCallback>;
     EditMode = <EditMode>;
     Default = <Value>;
@@ -45,6 +46,7 @@ _PropertyData_ are arranged like this
 ```
 * _Name_ is strictly a string, refers to the name of the property, such as `Name` or `CanCollide`.
 * _Generator_ is strictly a boolean, this determines whether or not when the default value will be called, if true default value will be called **ONCE** and whatever is returned will be saved into the object.
+* _Updater_ is strictly a boolean, this determines whether or not when the default value will be called, if true default value will be called as many times as the property is referenced, the index is not saved into the object.
 * _IsCallback_ is strictly a boolean, determines whether or not the default value is considered a callback only if the default value is a function. If true, the property can be overridden by another function to set the callback function.
 * _EditMode_ is strictly an integer value, Edit Mode determines the interaction for the property.
     * 0 - No read or write permissions
@@ -66,6 +68,7 @@ We need to load up Ripple in order for functionality to work correctly.
 {
     Name = 'RippleName';
     Generator = true;
+    Updater = false;
     IsCallback = false;
     EditMode = 1;
     Default = function(self)
@@ -82,6 +85,7 @@ If you wish to have a property be a proxy ripple, then simply return the `Ripple
 {
     Name = 'RippleName';
     Generator = true;
+    Updater = false;
     IsCallback = false;
     EditMode = 1;
     Default = function(self)
@@ -108,6 +112,7 @@ An example _PropertyData_ can be found below, note `Generator = true` is recomme
 {
     Name = 'Position';
     Generator = true;
+    Updater = false;
     IsCallback = false;
     EditMode = 3;
     Default = function(self)
@@ -123,6 +128,7 @@ Alternative execution can be found below, but note that the Vector has to be cre
 {
     Name = 'Position';
     Generator = false;
+    Updater = false;
     IsCallback = false;
     EditMode = 3;
     Default = (function(self)
